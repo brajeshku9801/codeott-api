@@ -18,7 +18,7 @@ export const uploadThumbnail = async (req, res) => {
 
 export const fetchCourses = async (req, res) => {
     try{
-        const courses = await CourseModel.find()
+        const courses = await CourseModel.find().sort({createdAt: -1})
         res.json(courses)
     }
     catch(err){
@@ -28,8 +28,8 @@ export const fetchCourses = async (req, res) => {
 
 export const createCourse = async (req, res) => {
     try{
-        const course = await CourseModel.create(req.body)
-        res.json(course)
+        await CourseModel.create(req.body)
+        res.json({message: 'Course created !'})
     }
     catch(err){
         res.status(err.status || 500).json({message: err.message})
