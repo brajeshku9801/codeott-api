@@ -45,7 +45,7 @@ export const updateCourse = async (req, res) => {
             error('course not found', 404)
         }
 
-        res.json(course)
+        res.json({message: 'Changes saved !'})
     }
     catch(err){
         res.status(err.status || 500).json({message: err.message})
