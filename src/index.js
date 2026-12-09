@@ -34,3 +34,6 @@ app.use('/course', CourseRouter)
 
 import CategoryRouter from './category/category.routes.js'
 app.use('/category', CategoryRouter)
+
+import paymentRouter from './payment/payment.routes.js'
+app.use('/payment', paymentRouter)
