@@ -12,9 +12,6 @@ export const rzpGard = (req, res, next) => {
 
         const mySignature = crypto.createHmac('sha256', process.env.RZP_WEBHOOK_SECRET).update(JSON.stringify(req.body)).digest('hex')
 
-        console.log('rzp signature - ', rzpSignature)
-        console.log('my signature - ', mySignature)
-
         if (rzpSignature !== mySignature) {
             error('invalid signature', 403)
         }

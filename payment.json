@@ -1,19 +1,19 @@
 {
   "entity": "event",
   "account_id": "acc_PveKB1BHA9AfcE",
-  "event": "payment.failed",
+  "event": "payment.authorized",
   "contains": [
     "payment"
   ],
   "payload": {
     "payment": {
       "entity": {
-        "id": "pay_UALF0JAwI7KEIs",
+        "id": "pay_UAiPfUtzcjDF42",
         "entity": "payment",
         "amount": 364000,
         "currency": "INR",
-        "status": "failed",
-        "order_id": "order_UALEuUmfr8CfRz",
+        "status": "authorized",
+        "order_id": "order_UAiPIGnSUS3C6r",
         "invoice_id": null,
         "international": false,
         "method": "netbanking",
@@ -25,27 +25,27 @@
         "bank": "BARB_R",
         "wallet": null,
         "vpa": null,
-        "email": "riya@gmail.com",
-        "contact": "+98765678",
+        "email": "user@gmail.com",
+        "contact": "+987656789",
         "notes": {
           "rzp_key_id": "rzp_test_Tvyk52aSIknSqg",
           "course_id": "6b1000179184684a96130808",
           "discount": 9,
-          "userId": "6b0429a1c2e9d28d0b73bba7"
+          "userId": "6b081d65eb1febed339f721e"
         },
         "fee": null,
         "tax": null,
-        "error_code": "BAD_REQUEST_ERROR",
-        "error_description": "Your payment didn't go through as it was declined by the bank. Try another payment method or contact your bank.",
-        "error_source": "bank",
-        "error_step": "payment_authorization",
-        "error_reason": "payment_failed",
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
         "acquirer_data": {
-          "bank_transaction_id": null
+          "bank_transaction_id": "9921538"
         },
-        "created_at": 1796905203
+        "created_at": 1796986806
       }
     }
   },
-  "created_at": 1796905206
+  "created_at": 1796986825
 }

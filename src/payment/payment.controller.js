@@ -6,7 +6,7 @@ import fs from 'fs'
 
 export const fetchPayment = async (req, res) => {
     try{
-        const payments = await paymentModel.find().sort({createdAt: -1})
+        const payments = await paymentModel.find().populate('course').sort({createdAt: -1})
         res.json(payments)
     }
     catch(err){
